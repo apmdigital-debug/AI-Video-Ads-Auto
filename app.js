@@ -2,7 +2,7 @@
  * app.js — Frontend AI Video Ads Automation (Google Apps Script REST API)
  */
 const API_CONFIG = {
-  SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbxvxcW_-UN2hhROj_6Hfgpj9waasMT2Kl8cXKvDvfYFhQ6g5HKMXQjHRJ_go1UbymSHaw/execI',
+  SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbxvxcW_-UN2hhROj_6Hfgpj9waasMT2Kl8cXKvDvfYFhQ6g5HKMXQjHRJ_go1UbymSHaw/exec',
   CACHE_KEY: 'ai_video_ads_cache_v1'
 };
 
